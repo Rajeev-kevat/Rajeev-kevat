@@ -50,5 +50,3 @@ Cloud computing · Network security · Cybersecurity fundamentals · Databases �
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,55:0b2030,100:06111f&height=90&section=footer" width="100%" alt="Footer" />
 </div>
-
-[Dark theme](https://raw.githubusercontent.com/Rajeev-kevat/Rajeev-kevat/output/github-snake-dark.svg) · [Ocean animation](https://raw.githubusercontent.com/Rajeev-kevat/Rajeev-kevat/output/ocean.gif)
