@@ -10,7 +10,7 @@
 </div>
 
 <p align="center">
-  <a href="https://rajkewat9.github.io"><img src="https://img.shields.io/badge/Portfolio-Visit%20my%20portfolio-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://portfolio.amitywalaraj.tech"><img src="https://img.shields.io/badge/Portfolio-Visit%20my%20portfolio-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/rajeevkevat/"><img src="https://img.shields.io/badge/LinkedIn-Connect-07131f?style=for-the-badge&logo=linkedin&logoColor=5eead4" alt="LinkedIn" /></a>
   <a href="mailto:amitywalaraj@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-07131f?style=for-the-badge&logo=gmail&logoColor=f6bd60" alt="Email" /></a>
 </p>
@@ -44,7 +44,7 @@ Cloud computing · Network security · Cybersecurity fundamentals · Databases �
 - [Certificate Generator](https://github.com/Rajeev-kevat/certificate-generator) — certificate generation tool
 
 <div align="center">
-  <a href="portfolio.amitywalaraj.tech"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f766e,100:06111f&height=62&text=VIEW%20FULL%20PORTFOLIO%20%E2%86%92&fontSize=21&fontColor=e0f2fe&fontAlignY=55" width="100%" alt="View full portfolio" /></a>
+    <a href="https://portfolio.amitywalaraj.tech"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f766e,100:06111f&height=62&text=VIEW%20FULL%20PORTFOLIO%20%E2%86%92&fontSize=21&fontColor=e0f2fe&fontAlignY=55" width="100%" alt="View full portfolio" /></a>
 </div>
 
 <div align="center">
