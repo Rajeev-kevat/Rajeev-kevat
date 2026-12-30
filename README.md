@@ -54,6 +54,10 @@ Cloud computing · Network security · Cybersecurity fundamentals · Databases �
 
 ## GitHub Contribution Snake
 
-![GitHub contribution snake animation](https://raw.githubusercontent.com/Rajeev-kevat/Rajeev-kevat/output/github-snake.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajeev-kevat/Rajeev-kevat/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rajeev-kevat/Rajeev-kevat/output/github-snake.svg" />
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Rajeev-kevat/Rajeev-kevat/output/github-snake.svg" />
+</picture>
 
 [Dark theme](https://raw.githubusercontent.com/Rajeev-kevat/Rajeev-kevat/output/github-snake-dark.svg) · [Ocean animation](https://raw.githubusercontent.com/Rajeev-kevat/Rajeev-kevat/output/ocean.gif)
